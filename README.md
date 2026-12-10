@@ -28,7 +28,7 @@ Protótipo navegável do sistema de checklists com o fluxo de execução de obra
 
 ## Dados
 
-- Status dos checklists lido dos painéis BRUTO e ACABAMENTOS - OBRAS - ARTUS em 10/12/2026 às 14:13 (conferido com a API: nenhuma divergência).
+- Status dos checklists lido dos painéis BRUTO e ACABAMENTOS - OBRAS - ARTUS em 10/12/2026 às 18:04 (conferido com a API: nenhuma divergência).
 - São 59 checklists de apartamento (A-01 a A-59), na sequência do sistema de 10/12/2026: liberação para reboco (A-05) e duto de exaustão (A-06) antes do encunhamento, sanitária de alvenaria nas instalações (A-16), reboco externo do apartamento (A-22, da construtora) depois do ar-condicionado e cotas e níveis das caixas fora do fluxo. A impermeabilização é separada em parede (A-27) e piso (A-38).
 - O fluxo tem 29 estágios.
 - Plantas do 3D importadas do Revit (ambientes_export.json). A casca do Revit (fachada e esquadrias) não vai neste repositório público; ela está só na versão interna do protótipo.
